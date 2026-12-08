@@ -7,7 +7,7 @@ import App from './App.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename="/moonlit-museum/">
       <App />
     </BrowserRouter>
   </StrictMode>,
