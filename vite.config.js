@@ -6,5 +6,6 @@ import { defineConfig } from 'vite'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), tailwindcss()],
-  build: { assetsInlineLimit: 0 }
+  build: { assetsInlineLimit: 0 },
+  base: "/moonlit-museum/"
 });
