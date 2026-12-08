@@ -1,4 +1,9 @@
 /*---------------------------------------------------------------------------------------
+  COMP 4513 - Assignment 2 (Alternate 2)
+  Single-Page App in React
+
+  Juliana Tafalla
+/*---------------------------------------------------------------------------------------
   APP
   --------------------------------------------------------------------------------------- 
   * main component that displays the implemented views and modals, handles routing,
