@@ -74,7 +74,6 @@ const About = (props) => {
                   welcome to the moonlit museum. muse upon the museum's archives of galleries, artists, and paintings. curate your personal archives under the moon's gentle gaze, eternally preserved just for you.
                 </p>
               </div>
-              
 
               <div id="ASSIGNMENT-DETAILS" className="py-2 text-base text-off-white">
                 <Modal.Heading className="text-xl text-yellow">assignment details</Modal.Heading>
@@ -110,15 +109,12 @@ const About = (props) => {
 
               <div id="REPOSITORY" className="py-2 text-base text-off-white">
                 <Modal.Heading className="text-xl text-yellow">github repository</Modal.Heading>
-                <ul className="list-disc pl-4">
-                  <li><span className="text-light-yellow">dev: </span><a href="https://github.com/Jollyanna/moonlit-museum">https://github.com/Jollyanna/moonlit-museum</a></li>
-                </ul>
+                <p className="text-light-yellow">visit the GitHub repository to see the website's source code and two branches</p> 
+                <a href="https://github.com/Jollyanna/moonlit-museum">https://github.com/Jollyanna/moonlit-museum</a>
               </div>
 
               <p className="text-center text-xs text-grey">... zzz ...</p>
             </Modal.Body>
-
-            
 
             <Modal.Footer>
               <Button className="bg-purple hover:bg-light-purple px-4 py-2 rounded-lg p-0 font-normal text-base" slot="close">
