@@ -76,33 +76,47 @@ const Paintings = (props) => {
     setIsLoading(true);
     switch (filterBy.filter) {
       case "title":
-        const t = await props.fetch(`paintings/search/${filterBy.value}`);
-        if (t && t.length > 0) setPaintings(t);
-        else                   setPaintings([]);
+        if (filterBy.value != "") {
+          const t = await props.fetch(`paintings/search/${filterBy.value}`);
+          if (t && t.length > 0) setPaintings(t);
+          else                   setPaintings([]);
+        } else                   setPaintings([]);
         break;
       
       case "gallery":
-        const g = await props.fetch(`paintings/galleries/${filterBy.value}`);
-        if (g && g.length > 0) setPaintings(g);
-        else                   setPaintings([]);
+        if (filterBy.value != "0") {
+          const g = await props.fetch(`paintings/galleries/${filterBy.value}`);
+          if (g && g.length > 0) setPaintings(g);
+          else                   setPaintings([]);
+        } else                   setPaintings([]);
         break;
       
       case "artist":
-        const a = await props.fetch(`paintings/artist/${filterBy.value}`);
-        if (a && a.length > 0) setPaintings(a);
-        else                   setPaintings([]);
+        if (filterBy.value != "0") {
+          const a = await props.fetch(`paintings/artist/${filterBy.value}`);
+          if (a && a.length > 0) setPaintings(a);
+          else                   setPaintings([]);
+        } else                   setPaintings([]);
         break;
       
+      case "year": // if users clicked the "year" filter, typed nothing, and pressed "filter"
+        if (!filterBy.value || filterBy.value == "") setPaintings([]);
+        break;
+
       case "yearLesser":
-        const yl = await props.fetch(`paintings/years/0/${filterBy.value - 1}`);
-        if (yl && yl.length > 0) setPaintings(yl);
-        else                     setPaintings([]);
+        if (filterBy.value != "") {
+          const yl = await props.fetch(`paintings/years/0/${filterBy.value - 1}`);
+          if (yl && yl.length > 0) setPaintings(yl);
+          else                     setPaintings([]);
+        } else                     setPaintings([]);
         break;
       
       case "yearGreater":
-        const yg = await props.fetch(`paintings/years/${parseInt(filterBy.value) + 1}/9999`);
-        if (yg && yg.length > 0) setPaintings(yg);
-        else                     setPaintings([]);
+        if (filterBy.value != "") {
+          const yg = await props.fetch(`paintings/years/${parseInt(filterBy.value) + 1}/9999`);
+          if (yg && yg.length > 0) setPaintings(yg);
+          else                     setPaintings([]);
+        } else                     setPaintings([]);
         break;
 
       default:

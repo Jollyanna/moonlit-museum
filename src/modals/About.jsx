@@ -111,7 +111,7 @@ const About = (props) => {
               <div id="REPOSITORY" className="py-2 text-base text-off-white">
                 <Modal.Heading className="text-xl text-yellow">github repository</Modal.Heading>
                 <ul className="list-disc pl-4">
-                  <li><span className="text-light-yellow">dev: </span>link</li>
+                  <li><span className="text-light-yellow">dev: </span><a href="https://github.com/Jollyanna/moonlit-museum">https://github.com/Jollyanna/moonlit-museum</a></li>
                 </ul>
               </div>
 

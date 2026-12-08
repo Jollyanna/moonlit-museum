@@ -2,7 +2,7 @@
   artists - ARTIST DETAILS
   ---------------------------------------------------------------------------------------
   * displays the details of the selected artist, which includes the artist's full name,
-  * death and birth years, nationality, gender, description, and url. users can
+  * birth and death years, nationality, gender, description, and url. users can
   * add the selected artist to their favourites list
   *
   * sub-component for the [artists] view
