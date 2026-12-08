@@ -1,0 +1,124 @@
+/*---------------------------------------------------------------------------------------
+  index.css
+  ---------------------------------------------------------------------------------------  * 
+  * stylesheet that contains Tailwind theme variables, HeroUI component classes, 
+  * and miscellaneous styling
+  ---------------------------------------------------------------------------------------*/
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
+@import "tailwindcss";
+@import "@heroui/styles";
+
+/* Tailwind theme variables */
+@theme {
+  --font-outfit: "Outfit", sans-serif;
+
+  --color-darkest-blue: #000020;
+  --color-dark-blue: #161e40;
+  --color-blue: #1b1e4f;
+  --color-light-blue: #1b2d69;
+  --color-lightest-blue: #3857bf;
+  --color-purple: #423f7f;
+  --color-light-purple: #535090;
+  --color-off-white: #f5f2ff;
+  --color-grey: #bcb7cc;
+  --color-yellow: #fae1a0;
+  --color-light-yellow: #f5e6bf;
+}
+
+/* HeroUI component classes */
+@layer components {
+  /* customization for HeroUI Modal */
+  .modal__close-trigger {
+    @apply rounded-full bg-purple hover:bg-light-purple text-off-white;
+  }
+
+  .modal__dialog {
+    @apply bg-blue;
+  }
+
+  /* customization for HeroUI Toast */
+  .toast {
+    @apply bg-light-blue;
+  }
+
+  .toast__content {
+    @apply items-center;
+  }
+
+  .toast__title {
+    @apply text-center font-normal text-base text-off-white;
+  }
+
+  .toast__close-button {
+    @apply rounded-full border-none bg-purple hover:bg-light-purple text-off-white;
+  }
+}
+
+/* customization for HeroUI Modal */
+:root {
+  --scrollbar-thumb: rgba(56, 87, 191, 0.7); /* overrides original variable */
+}
+
+* {
+  font-family: var(--font-outfit);
+}
+
+main {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  overflow: auto;
+  width: 100%;
+  height: 100vh;
+  padding: 0;
+  margin: 0;
+  background-color: rgba(0, 0, 32, 1);
+  background-image: linear-gradient(to top, rgba(0, 0, 32, 0.98) 50%,  rgba(22, 30, 64, 0.8) 100%), url("../src/assets/background.png"); 
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* styling for scrollbars */
+::-webkit-scrollbar { width: 7px; }
+
+/* track styling */
+::-webkit-scrollbar-track {
+  background-color: rgba(0, 0, 32, 0.7);
+  border-radius: 3px;
+}
+
+/* handle styling */
+::-webkit-scrollbar-thumb {
+  background-color: rgba(56, 87, 191, 0.7);
+  border-radius: 3px;
+  max-height: 100px;
+}
+
+button:hover {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: default;
+}
+
+/* styling for the custom border */
+.bordered {
+  border-radius: 3px;
+  border-width: 15px;
+  border-style: solid;
+  border-image-source: url("../src/assets/border-yellow.png");
+  border-image-slice: 10%;
+  border-image-repeat: round;
+}
+
+summary {
+  list-style-type: none;
+  cursor: pointer;
+}
+
+/* styling for PaintingsFilter's sub-components */
+.checkbox input[type=checkbox] {
+  display: none;
+}
