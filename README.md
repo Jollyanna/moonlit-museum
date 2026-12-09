@@ -3,7 +3,7 @@
 
 > initializing [ Matrix Of Organized kNowledge ] . . .
 <div id="introduction" align="center">
-  <a href="https://github.com/juliana-tafalla/garden-of-dreams">
+  <a href="https://jollyanna.github.io/moonlit-museum/">
       <img src="src/assets/moonlit-museum-logo.svg" alt="moonlit museum's logo. welcome!">
   </a>
   <h3>moonlit museum</h3>
