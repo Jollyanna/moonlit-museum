@@ -31,8 +31,8 @@
 <!-- ASSIGNMENT DETAILS -->
 ## Assignment Details
 The repository holds the code for a single-page application for COMP 4513's second assignment (alternate 2) at Mount Royal University. 
-This is the `dev` branch of the repository, which contains the development version of the React application. 
-Click [here](https://github.com/Jollyanna/moonlit-museum/tree/main) to visit the `main` branch of the repository for the production version.
+This is the `main` branch of the repository, which contains the production version of the React application. 
+Click [here](https://github.com/Jollyanna/moonlit-museum/tree/dev) to visit the `dev` branch of the repository for the development version.
 
 Moonlit Museum is a single-page art gallery application designed and developed by Juliana Tafalla. The website includes the following features:
 - Browse through artists, paintings, and galleries
