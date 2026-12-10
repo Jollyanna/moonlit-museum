@@ -44,7 +44,7 @@ Regarding the data source, the assignment works with the first assignment's data
 Images for the artists and paintings are provided by the given Cloudinary CDN urls. 
 The rest of the assets (background, border, and logo) are drawn by me.
 
-The website is hosted on GitHub Pages. Visit the [Moonlit Museum](https://jollyanna.github.io/moonlit-museum/)!
+The website is hosted on GitHub Pages. Visit [Moonlit Museum](https://jollyanna.github.io/moonlit-museum/)!
 
 <!-- TECHNOLOGIES USED -->
 ## Technologies Used
